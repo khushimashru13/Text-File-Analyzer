@@ -1,0 +1,4 @@
+Python is easy. Python is powerful.
+Contact: info@example.com
+A text file analyzer can count words and find useful details.
+For help, write to support@example.org or team@example.net.
