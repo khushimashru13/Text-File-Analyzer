@@ -98,7 +98,7 @@ The Text File Analyzer mini project successfully analyzes text files and perform
 This project helps in understanding how Python can be used to process, analyze and manage text files efficiently.
 
 ## 13. Author
-**Name: Khushi
+Name: Khushi
 
 **Project:** Text File Analyzer
 
